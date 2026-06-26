@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+research_env/
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+
+# Data
+data/
+
+# Vector DB
+chroma/
+vector_db/
